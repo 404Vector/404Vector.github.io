@@ -6,17 +6,29 @@
       <description>Last 10 notes on HSV</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>enikk 개발 일지</title>
+    <link>https://quartz.jzhao.xyz/Garden/Engineering/enikk-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80/enikk-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80</link>
+    <guid>https://quartz.jzhao.xyz/Garden/Engineering/enikk-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80/enikk-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80</guid>
+    <description><![CDATA[ 개인용 AI Agent enikk를 만들면서 쓰는 개발 회고와 주간 개발 일지를 모은다. ]]></description>
+    <pubDate>Sun, 29 Nov 2026 04:15:00 GMT</pubDate>
+  </item><item>
     <title>Photometric Stereo Optic System</title>
     <link>https://quartz.jzhao.xyz/Project/Photometric-Stereo-Optic-System</link>
     <guid>https://quartz.jzhao.xyz/Project/Photometric-Stereo-Optic-System</guid>
     <description><![CDATA[ 광원 조절 및 자체 알고리즘으로 3D 형상 추출 속도와 안정성을 확보. ]]></description>
-    <pubDate>Sat, 28 Nov 2026 04:35:44 GMT</pubDate>
+    <pubDate>Sat, 28 Nov 2026 19:18:13 GMT</pubDate>
   </item><item>
     <title>index</title>
     <link>https://quartz.jzhao.xyz/Garden/</link>
     <guid>https://quartz.jzhao.xyz/Garden/</guid>
     <description><![CDATA[ HyeongSeok의 디지털 가든 — ML Engineer로서 탐구한 기술 지식의 퍼블릭 노트 모음 ]]></description>
-    <pubDate>Sat, 28 Nov 2026 04:35:44 GMT</pubDate>
+    <pubDate>Sat, 28 Nov 2026 19:18:13 GMT</pubDate>
+  </item><item>
+    <title>enikk 개발 회고 1 - 설계부터 첫 대화까지</title>
+    <link>https://quartz.jzhao.xyz/Garden/Engineering/enikk-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80/enikk-%EA%B0%9C%EB%B0%9C-%ED%9A%8C%EA%B3%A0-1---%EC%84%A4%EA%B3%84%EB%B6%80%ED%84%B0-%EC%B2%AB-%EB%8C%80%ED%99%94%EA%B9%8C%EC%A7%80</link>
+    <guid>https://quartz.jzhao.xyz/Garden/Engineering/enikk-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80/enikk-%EA%B0%9C%EB%B0%9C-%ED%9A%8C%EA%B3%A0-1---%EC%84%A4%EA%B3%84%EB%B6%80%ED%84%B0-%EC%B2%AB-%EB%8C%80%ED%99%94%EA%B9%8C%EC%A7%80</guid>
+    <description><![CDATA[ 개인용 AI Agent enikk를 설계하고 Slack에서 처음 대화하기까지 이틀 동안 한 일을 정리 ]]></description>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
   </item><item>
     <title>Performance</title>
     <link>https://quartz.jzhao.xyz/Garden/Engineering/Performance/Performance</link>
@@ -52,18 +64,6 @@
     <link>https://quartz.jzhao.xyz/Personal/Linux-Command-Collection</link>
     <guid>https://quartz.jzhao.xyz/Personal/Linux-Command-Collection</guid>
     <description><![CDATA[ 자주 사용되는 리눅스 명령어와 사용 예시를 정리한 종합 가이드입니다. ]]></description>
-    <pubDate>Mon, 23 Jun 2025 20:47:33 GMT</pubDate>
-  </item><item>
-    <title>Open Source Contiribution</title>
-    <link>https://quartz.jzhao.xyz/Personal/Open-Source-Contiribution</link>
-    <guid>https://quartz.jzhao.xyz/Personal/Open-Source-Contiribution</guid>
-    <description><![CDATA[ 오픈소스 기여 기록 — MMDetection3D PR 및 기여 과정 회고 ]]></description>
-    <pubDate>Mon, 23 Jun 2025 20:47:33 GMT</pubDate>
-  </item><item>
-    <title>Rust Study</title>
-    <link>https://quartz.jzhao.xyz/Personal/Rust-Study</link>
-    <guid>https://quartz.jzhao.xyz/Personal/Rust-Study</guid>
-    <description><![CDATA[ Rust의 스마트 포인터: Box, Rc, RefCell, Deref, Drop 활용법 ]]></description>
     <pubDate>Mon, 23 Jun 2025 20:47:33 GMT</pubDate>
   </item>
     </channel>
