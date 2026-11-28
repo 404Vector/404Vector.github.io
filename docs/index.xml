@@ -10,13 +10,25 @@
     <link>https://quartz.jzhao.xyz/Project/Photometric-Stereo-Optic-System</link>
     <guid>https://quartz.jzhao.xyz/Project/Photometric-Stereo-Optic-System</guid>
     <description><![CDATA[ 광원 조절 및 자체 알고리즘으로 3D 형상 추출 속도와 안정성을 확보. ]]></description>
-    <pubDate>Mon, 23 Mar 2026 03:06:22 GMT</pubDate>
+    <pubDate>Sat, 28 Nov 2026 04:33:20 GMT</pubDate>
   </item><item>
     <title>index</title>
     <link>https://quartz.jzhao.xyz/Garden/</link>
     <guid>https://quartz.jzhao.xyz/Garden/</guid>
     <description><![CDATA[ HyeongSeok의 디지털 가든 — ML Engineer로서 탐구한 기술 지식의 퍼블릭 노트 모음 ]]></description>
-    <pubDate>Mon, 23 Mar 2026 03:06:22 GMT</pubDate>
+    <pubDate>Sat, 28 Nov 2026 04:33:20 GMT</pubDate>
+  </item><item>
+    <title>Performance</title>
+    <link>https://quartz.jzhao.xyz/Garden/Engineering/Performance/Performance</link>
+    <guid>https://quartz.jzhao.xyz/Garden/Engineering/Performance/Performance</guid>
+    <description><![CDATA[ 서비스의 지연 시간, 처리량, 용량 계획 등 성능 엔지니어링 지식을 다룬다. ]]></description>
+    <pubDate>Fri, 27 Nov 2026 23:40:00 GMT</pubDate>
+  </item><item>
+    <title>가장 느린 1%는 서버를 얼마나 쓰고 있을까 — 로렌츠 곡선과 리틀의 법칙으로 꼬리 지연 비용 계산하기</title>
+    <link>https://quartz.jzhao.xyz/Garden/Engineering/Performance/%EA%BC%AC%EB%A6%AC-%EC%A7%80%EC%97%B0%EC%9D%98-%EB%B9%84%EC%9A%A9---%EB%A1%9C%EB%A0%8C%EC%B8%A0-%EA%B3%A1%EC%84%A0%EA%B3%BC-%EB%A6%AC%ED%8B%80%EC%9D%98-%EB%B2%95%EC%B9%99</link>
+    <guid>https://quartz.jzhao.xyz/Garden/Engineering/Performance/%EA%BC%AC%EB%A6%AC-%EC%A7%80%EC%97%B0%EC%9D%98-%EB%B9%84%EC%9A%A9---%EB%A1%9C%EB%A0%8C%EC%B8%A0-%EA%B3%A1%EC%84%A0%EA%B3%BC-%EB%A6%AC%ED%8B%80%EC%9D%98-%EB%B2%95%EC%B9%99</guid>
+    <description><![CDATA[ 가장 느린 1%의 요청이 평균 지연과 서버 동시성에서 차지하는 몫을 로렌츠 곡선과 리틀의 법칙으로 계산한다. ]]></description>
+    <pubDate>Fri, 27 Nov 2026 23:30:00 GMT</pubDate>
   </item><item>
     <title>2023년 회고-ML Engineer로서의 첫걸음</title>
     <link>https://quartz.jzhao.xyz/Personal/2023%EB%85%84-%ED%9A%8C%EA%B3%A0-ML-Engineer%EB%A1%9C%EC%84%9C%EC%9D%98-%EC%B2%AB%EA%B1%B8%EC%9D%8C</link>
@@ -52,18 +64,6 @@
     <link>https://quartz.jzhao.xyz/Personal/Rust-Study</link>
     <guid>https://quartz.jzhao.xyz/Personal/Rust-Study</guid>
     <description><![CDATA[ Rust의 스마트 포인터: Box, Rc, RefCell, Deref, Drop 활용법 ]]></description>
-    <pubDate>Mon, 23 Jun 2025 20:47:33 GMT</pubDate>
-  </item><item>
-    <title>Tmux 설치 및 사용법</title>
-    <link>https://quartz.jzhao.xyz/Personal/Tmux-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95</link>
-    <guid>https://quartz.jzhao.xyz/Personal/Tmux-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95</guid>
-    <description><![CDATA[ tmux는 ssh 연결이 끊겨도 세션을 유지하여 원격 서버 훈련의 부담을 줄여준다. ]]></description>
-    <pubDate>Mon, 23 Jun 2025 20:47:33 GMT</pubDate>
-  </item><item>
-    <title>Text Region 검출기</title>
-    <link>https://quartz.jzhao.xyz/Personal/Toy/Text-Region-%EA%B2%80%EC%B6%9C%EA%B8%B0</link>
-    <guid>https://quartz.jzhao.xyz/Personal/Toy/Text-Region-%EA%B2%80%EC%B6%9C%EA%B8%B0</guid>
-    <description><![CDATA[ Streamlit과 FastAPI로 구현한 이미지 텍스트 검출 웹 서비스 개발 과정과 결과. ]]></description>
     <pubDate>Mon, 23 Jun 2025 20:47:33 GMT</pubDate>
   </item>
     </channel>
